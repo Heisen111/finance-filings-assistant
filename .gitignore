@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.env
+
+# Vector indexes (rebuilt locally from PDFs)
+faiss_store*
+
+# Noncommercial FinanceBench PDFs, dataset JSONLs, and raw answer/grading outputs
+data/pdfs/
+data/*.jsonl
+results/*.progress.jsonl
+results/answers_*.json
+results/grader_check.csv

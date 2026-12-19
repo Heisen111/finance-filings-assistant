@@ -1,0 +1,1359 @@
+{
+  "run": "vector_bge",
+  "overall": {
+    "n": 42,
+    "page_hit@1": 0.16666666666666666,
+    "all_pages@1": 0.16666666666666666,
+    "doc_hit@1": 0.8333333333333334,
+    "page_hit@3": 0.2857142857142857,
+    "all_pages@3": 0.2857142857142857,
+    "doc_hit@3": 0.9761904761904762,
+    "page_hit@5": 0.35714285714285715,
+    "all_pages@5": 0.3333333333333333,
+    "doc_hit@5": 0.9761904761904762,
+    "page_hit@10": 0.47619047619047616,
+    "all_pages@10": 0.4523809523809524,
+    "doc_hit@10": 1.0,
+    "page_hit@20": 0.5476190476190477,
+    "all_pages@20": 0.47619047619047616,
+    "doc_hit@20": 1.0,
+    "page_hit@50": 0.6190476190476191,
+    "all_pages@50": 0.5714285714285714,
+    "doc_hit@50": 1.0,
+    "mrr": 0.2560467693570935,
+    "avg_latency_ms": 80.18832857123925
+  },
+  "by_type": {
+    "domain-relevant": {
+      "n": 28,
+      "page_hit@1": 0.17857142857142858,
+      "all_pages@1": 0.17857142857142858,
+      "doc_hit@1": 0.8571428571428571,
+      "page_hit@3": 0.32142857142857145,
+      "all_pages@3": 0.32142857142857145,
+      "doc_hit@3": 0.9642857142857143,
+      "page_hit@5": 0.42857142857142855,
+      "all_pages@5": 0.39285714285714285,
+      "doc_hit@5": 0.9642857142857143,
+      "page_hit@10": 0.4642857142857143,
+      "all_pages@10": 0.42857142857142855,
+      "doc_hit@10": 1.0,
+      "page_hit@20": 0.5714285714285714,
+      "all_pages@20": 0.4642857142857143,
+      "doc_hit@20": 1.0,
+      "page_hit@50": 0.6428571428571429,
+      "all_pages@50": 0.5714285714285714,
+      "doc_hit@50": 1.0,
+      "mrr": 0.2770123309063885,
+      "avg_latency_ms": 103.047353571193
+    },
+    "novel-generated": {
+      "n": 8,
+      "page_hit@1": 0.25,
+      "all_pages@1": 0.25,
+      "doc_hit@1": 1.0,
+      "page_hit@3": 0.25,
+      "all_pages@3": 0.25,
+      "doc_hit@3": 1.0,
+      "page_hit@5": 0.25,
+      "all_pages@5": 0.25,
+      "doc_hit@5": 1.0,
+      "page_hit@10": 0.625,
+      "all_pages@10": 0.625,
+      "doc_hit@10": 1.0,
+      "page_hit@20": 0.625,
+      "all_pages@20": 0.625,
+      "doc_hit@20": 1.0,
+      "page_hit@50": 0.75,
+      "all_pages@50": 0.75,
+      "doc_hit@50": 1.0,
+      "mrr": 0.29970238095238094,
+      "avg_latency_ms": 29.841137499715842
+    },
+    "metrics-generated": {
+      "n": 6,
+      "page_hit@1": 0.0,
+      "all_pages@1": 0.0,
+      "doc_hit@1": 0.5,
+      "page_hit@3": 0.16666666666666666,
+      "all_pages@3": 0.16666666666666666,
+      "doc_hit@3": 1.0,
+      "page_hit@5": 0.16666666666666666,
+      "all_pages@5": 0.16666666666666666,
+      "doc_hit@5": 1.0,
+      "page_hit@10": 0.3333333333333333,
+      "all_pages@10": 0.3333333333333333,
+      "doc_hit@10": 1.0,
+      "page_hit@20": 0.3333333333333333,
+      "all_pages@20": 0.3333333333333333,
+      "doc_hit@20": 1.0,
+      "page_hit@50": 0.3333333333333333,
+      "all_pages@50": 0.3333333333333333,
+      "doc_hit@50": 1.0,
+      "mrr": 0.09999999999999999,
+      "avg_latency_ms": 40.64246666681962
+    }
+  },
+  "per_question": [
+    {
+      "id": "financebench_id_00499",
+      "question_type": "domain-relevant",
+      "first_page_rank": 11,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01226",
+      "question_type": "domain-relevant",
+      "first_page_rank": null,
+      "first_doc_rank": 2,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01865",
+      "question_type": "novel-generated",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01319",
+      "question_type": "domain-relevant",
+      "first_page_rank": 2,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00540",
+      "question_type": "domain-relevant",
+      "first_page_rank": 5,
+      "first_doc_rank": 2,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": true
+      },
+      "doc_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_10420",
+      "question_type": "metrics-generated",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_06655",
+      "question_type": "metrics-generated",
+      "first_page_rank": null,
+      "first_doc_rank": 2,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_08135",
+      "question_type": "metrics-generated",
+      "first_page_rank": 10,
+      "first_doc_rank": 2,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_08286",
+      "question_type": "metrics-generated",
+      "first_page_rank": 2,
+      "first_doc_rank": 2,
+      "any_page_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00799",
+      "question_type": "domain-relevant",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01079",
+      "question_type": "domain-relevant",
+      "first_page_rank": 4,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01148",
+      "question_type": "domain-relevant",
+      "first_page_rank": 1,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00684",
+      "question_type": "domain-relevant",
+      "first_page_rank": 17,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00222",
+      "question_type": "domain-relevant",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00995",
+      "question_type": "domain-relevant",
+      "first_page_rank": 8,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01198",
+      "question_type": "domain-relevant",
+      "first_page_rank": 3,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00917",
+      "question_type": "domain-relevant",
+      "first_page_rank": 4,
+      "first_doc_rank": 3,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01279",
+      "question_type": "domain-relevant",
+      "first_page_rank": 2,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00563",
+      "question_type": "novel-generated",
+      "first_page_rank": 8,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00757",
+      "question_type": "novel-generated",
+      "first_page_rank": 1,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00476",
+      "question_type": "domain-relevant",
+      "first_page_rank": 1,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01028",
+      "question_type": "domain-relevant",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00723",
+      "question_type": "domain-relevant",
+      "first_page_rank": null,
+      "first_doc_rank": 10,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00720",
+      "question_type": "domain-relevant",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01351",
+      "question_type": "domain-relevant",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01964",
+      "question_type": "novel-generated",
+      "first_page_rank": 8,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01981",
+      "question_type": "novel-generated",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00685",
+      "question_type": "domain-relevant",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01077",
+      "question_type": "domain-relevant",
+      "first_page_rank": 28,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01275",
+      "question_type": "domain-relevant",
+      "first_page_rank": 1,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00517",
+      "question_type": "domain-relevant",
+      "first_page_rank": 3,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01091",
+      "question_type": "domain-relevant",
+      "first_page_rank": 1,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00678",
+      "question_type": "domain-relevant",
+      "first_page_rank": 49,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01290",
+      "question_type": "domain-relevant",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00464",
+      "question_type": "novel-generated",
+      "first_page_rank": 1,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00494",
+      "question_type": "novel-generated",
+      "first_page_rank": 10,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00585",
+      "question_type": "novel-generated",
+      "first_page_rank": 21,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01009",
+      "question_type": "domain-relevant",
+      "first_page_rank": 17,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_00735",
+      "question_type": "domain-relevant",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_01328",
+      "question_type": "domain-relevant",
+      "first_page_rank": 1,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "all_pages_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_03620",
+      "question_type": "metrics-generated",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    },
+    {
+      "id": "financebench_id_04481",
+      "question_type": "metrics-generated",
+      "first_page_rank": null,
+      "first_doc_rank": 1,
+      "any_page_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "all_pages_hit": {
+        "1": false,
+        "3": false,
+        "5": false,
+        "10": false,
+        "20": false,
+        "50": false
+      },
+      "doc_hit": {
+        "1": true,
+        "3": true,
+        "5": true,
+        "10": true,
+        "20": true,
+        "50": true
+      }
+    }
+  ]
+}
