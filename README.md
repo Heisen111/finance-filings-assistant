@@ -16,7 +16,8 @@ Question answering over SEC 10-K filings with 0-based page citations, evaluated 
 
 Financial analysts often spend time hunting through 200-page SEC 10-K filings to find a single footnote, segment breakdown, or income-statement line item. This project indexes local 10-K PDFs into a FAISS vector store, retrieves the most relevant chunks for a question, and asks an LLM to answer using only that retrieved context while citing the exact document name and 0-based page number (or stating that it cannot find the answer).
 
-> **Demo** : <img width="1816" height="530" alt="finance-filings-assistant demo" src="https://github.com/user-attachments/assets/6f240d5b-7632-42cc-b260-da1ca5637884" />
+> **Demo** : <img width="1816" height="530" alt="finance-filings-assistant demo" src="https://github.com/user-attachments/assets/def458f1-6a74-4379-a272-a868b60fe8e5" />
+
 ---
 
 
