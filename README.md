@@ -1,3 +1,4 @@
+
 # Finance Filings Assistant
 
 Question answering over SEC 10-K filings with 0-based page citations, evaluated on a 42-question subset of FinanceBench across 16 PDFs.
@@ -15,9 +16,10 @@ Question answering over SEC 10-K filings with 0-based page citations, evaluated 
 
 Financial analysts often spend time hunting through 200-page SEC 10-K filings to find a single footnote, segment breakdown, or income-statement line item. This project indexes local 10-K PDFs into a FAISS vector store, retrieves the most relevant chunks for a question, and asks an LLM to answer using only that retrieved context while citing the exact document name and 0-based page number (or stating that it cannot find the answer).
 
-> **Demo GIF placeholder:** TODO - add the demo GIF here after pushing.
-
+> **Demo** : <img width="1816" height="530" alt="finance-filings-assistant demo" src="https://github.com/user-attachments/assets/6f240d5b-7632-42cc-b260-da1ca5637884" />
 ---
+
+
 
 ## 2. How It Works
 
@@ -56,6 +58,9 @@ This project is evaluated on a 42-question subset of the 150 open-source questio
 - `BESTBUY_2023_10K.pdf`
 - `BOEING_2022_10K.pdf`
 - `PEPSICO_2022_10K.pdf`
+
+
+
 
 Because FinanceBench is distributed under a noncommercial license, neither the PDFs nor the dataset JSONL files (nor raw answer outputs containing question text or answer keys) are included in this repository. Download `financebench_open_source.jsonl` and the 16 PDFs directly from the [FinanceBench repository](https://github.com/patronus-ai/financebench) and place them in `data/` and `data/pdfs/` before running `filter_questions.py`. Aggregate evaluation numbers are stored in [results/SUMMARY.md](results/SUMMARY.md).
 
